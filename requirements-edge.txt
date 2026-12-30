@@ -1,0 +1,21 @@
+# local cpu export, quantization, and benchmarking dependencies
+torch
+torchvision
+onnx
+onnxruntime
+onnxconverter-common
+onnxscript
+numpy
+pandas
+scikit-learn
+scipy
+pillow
+pyyaml
+tqdm
+matplotlib
+seaborn
+ImageHash
+psutil
+pytest
+onnxsim
+onnxruntime-openvino

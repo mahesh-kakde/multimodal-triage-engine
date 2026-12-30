@@ -1,0 +1,14 @@
+# keep torch/torchvision unpinned so kaggle keeps its preinstalled cuda build
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+scipy
+pillow
+pyyaml
+tqdm
+wandb
+matplotlib
+seaborn
+ImageHash
