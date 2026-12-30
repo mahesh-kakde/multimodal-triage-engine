@@ -1,0 +1,20 @@
+base_config: configs/default.yaml
+
+experiment:
+  name: s2_diagnostic_biopsed_convnext_tiny_multitask
+  seeds: [42]
+  output_dir: checkpoints/s2_diagnostic_biopsed
+
+data:
+  # diagnostic leakage check only; never report as headline result
+  exclude_cols: [patient_id, lesion_id, img_id, diagnostic]
+  preprocessor_file: data/splits/tab_preprocessor_s2_biopsed.json
+
+model:
+  backbone: convnext_tiny
+  fusion_mode: cross_attn
+  use_aux_head: true
+
+loss:
+  name: focal
+  aux_weight: 0.4

@@ -1,0 +1,14 @@
+base_config: configs/default.yaml
+
+experiment:
+  name: a6_cross_attn_convnext_tiny_focal_multitask
+  output_dir: checkpoints/a6_cross_attn_full
+
+model:
+  backbone: convnext_tiny
+  fusion_mode: cross_attn
+  use_aux_head: true
+
+loss:
+  name: focal
+  aux_weight: 0.4

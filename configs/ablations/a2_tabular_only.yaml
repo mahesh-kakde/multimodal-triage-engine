@@ -1,0 +1,14 @@
+base_config: configs/default.yaml
+
+experiment:
+  name: a2_tabular_only_focal
+  output_dir: checkpoints/a2_tabular_only
+
+model:
+  backbone: none
+  fusion_mode: tabular_only
+  use_aux_head: false
+
+loss:
+  name: focal
+  aux_weight: 0.0

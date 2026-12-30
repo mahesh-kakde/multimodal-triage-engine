@@ -1,0 +1,14 @@
+base_config: configs/default.yaml
+
+experiment:
+  name: a7_cross_attn_efficientnet_b0_focal_multitask
+  output_dir: checkpoints/a7_efficientnet_b0_full
+
+model:
+  backbone: efficientnet_b0
+  fusion_mode: cross_attn
+  use_aux_head: true
+
+loss:
+  name: focal
+  aux_weight: 0.4

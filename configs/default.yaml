@@ -1,0 +1,44 @@
+experiment:
+  name: convnext_tiny_cross_attn_multitask
+  seeds: [42, 1337, 2026]
+  output_dir: checkpoints/convnext_tiny_full
+
+data:
+  root_dir: data/pad_ufes_20
+  split_file: data/splits/pad_split_seed42.json
+  preprocessor_file: data/splits/tab_preprocessor.json
+  image_size: 224
+  exclude_cols: [patient_id, lesion_id, img_id, diagnostic, biopsed]
+  binary_ack_as_positive: false  # true only for sensitivity ablation s1
+  num_workers: 2
+
+model:
+  backbone: convnext_tiny  # convnext_tiny | efficientnet_b0 | vit_b_16 | none
+  fusion_mode: cross_attn  # image_only | tabular_only | concat | cross_attn
+  embed_dim: 256
+  attn_heads: 8
+  dropout: 0.2
+  use_aux_head: true
+  tabular_feature_dropout: 0.15
+  tabular_full_sample_dropout: 0.05
+
+loss:
+  name: focal  # ce | weighted_ce | focal
+  gamma: 2.0
+  alpha_mode: effective_num  # effective_num | inv_sqrt | none
+  effective_beta: 0.999
+  aux_weight: 0.4
+
+train:
+  batch_size: 32
+  max_epochs: 40
+  warmup_epochs: 3
+  early_stop_patience: 8
+  early_stop_metric: val_macro_f1
+  lr_backbone: 1.0e-4
+  lr_head: 3.0e-4
+  weight_decay: 0.01
+  grad_clip_norm: 1.0
+  use_amp: true
+  wandb_mode: online  # online | offline | disabled
+  wandb_project: multimodal-triage-engine

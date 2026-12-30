@@ -1,0 +1,14 @@
+base_config: configs/default.yaml
+
+experiment:
+  name: a4_concat_convnext_tiny_focal
+  output_dir: checkpoints/a4_concat_focal
+
+model:
+  backbone: convnext_tiny
+  fusion_mode: concat
+  use_aux_head: false
+
+loss:
+  name: focal
+  aux_weight: 0.0

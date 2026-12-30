@@ -1,0 +1,17 @@
+base_config: configs/default.yaml
+
+experiment:
+  name: s1_ack_positive_convnext_tiny_multitask
+  output_dir: checkpoints/s1_ack_positive
+
+data:
+  binary_ack_as_positive: true
+
+model:
+  backbone: convnext_tiny
+  fusion_mode: cross_attn
+  use_aux_head: true
+
+loss:
+  name: focal
+  aux_weight: 0.4

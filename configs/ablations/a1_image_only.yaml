@@ -1,0 +1,14 @@
+base_config: configs/default.yaml
+
+experiment:
+  name: a1_image_only_convnext_tiny_focal
+  output_dir: checkpoints/a1_image_only
+
+model:
+  backbone: convnext_tiny
+  fusion_mode: image_only
+  use_aux_head: false
+
+loss:
+  name: focal
+  aux_weight: 0.0

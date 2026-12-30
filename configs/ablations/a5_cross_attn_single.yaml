@@ -1,0 +1,14 @@
+base_config: configs/default.yaml
+
+experiment:
+  name: a5_cross_attn_convnext_tiny_focal_single
+  output_dir: checkpoints/a5_cross_attn_single
+
+model:
+  backbone: convnext_tiny
+  fusion_mode: cross_attn
+  use_aux_head: false
+
+loss:
+  name: focal
+  aux_weight: 0.0

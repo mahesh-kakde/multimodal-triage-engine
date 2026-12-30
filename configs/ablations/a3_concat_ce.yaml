@@ -1,0 +1,15 @@
+base_config: configs/default.yaml
+
+experiment:
+  name: a3_concat_convnext_tiny_ce
+  output_dir: checkpoints/a3_concat_ce
+
+model:
+  backbone: convnext_tiny
+  fusion_mode: concat
+  use_aux_head: false
+
+loss:
+  name: ce
+  alpha_mode: none
+  aux_weight: 0.0

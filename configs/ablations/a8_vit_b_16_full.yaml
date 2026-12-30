@@ -1,0 +1,14 @@
+base_config: configs/default.yaml
+
+experiment:
+  name: a8_cross_attn_vit_b_16_focal_multitask
+  output_dir: checkpoints/a8_vit_b_16_full
+
+model:
+  backbone: vit_b_16
+  fusion_mode: cross_attn
+  use_aux_head: true
+
+loss:
+  name: focal
+  aux_weight: 0.4
