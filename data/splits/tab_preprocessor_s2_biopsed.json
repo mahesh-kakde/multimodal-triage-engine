@@ -1,0 +1,200 @@
+{
+  "exclude_cols": [
+    "patient_id",
+    "lesion_id",
+    "img_id",
+    "diagnostic"
+  ],
+  "rare_min_count": 5,
+  "cat_cols": [
+    "gender",
+    "background_father",
+    "background_mother",
+    "fitspatrick",
+    "region",
+    "smoke",
+    "drink",
+    "pesticide",
+    "skin_cancer_history",
+    "cancer_history",
+    "has_piped_water",
+    "has_sewage_system",
+    "itch",
+    "grew",
+    "hurt",
+    "changed",
+    "bleed",
+    "elevation",
+    "biopsed"
+  ],
+  "num_cols": [
+    "age",
+    "diameter_1",
+    "diameter_2"
+  ],
+  "missing_flag_cols": [
+    "age_missing",
+    "diameter_1_missing",
+    "diameter_2_missing"
+  ],
+  "cat_vocabs": {
+    "gender": {
+      "<UNK>": 0,
+      "FEMALE": 1,
+      "MALE": 2
+    },
+    "background_father": {
+      "<UNK>": 0,
+      "<RARE>": 1,
+      "BRAZIL": 2,
+      "GERMANY": 3,
+      "ITALY": 4,
+      "NETHERLANDS": 5,
+      "POMERANIA": 6,
+      "PORTUGAL": 7
+    },
+    "background_mother": {
+      "<UNK>": 0,
+      "<RARE>": 1,
+      "BRAZIL": 2,
+      "GERMANY": 3,
+      "ITALY": 4,
+      "NETHERLANDS": 5,
+      "POLAND": 6,
+      "POMERANIA": 7,
+      "PORTUGAL": 8
+    },
+    "fitspatrick": {
+      "<UNK>": 0,
+      "1": 1,
+      "2": 2,
+      "3": 3,
+      "4": 4,
+      "5": 5,
+      "6": 6
+    },
+    "region": {
+      "<UNK>": 0,
+      "ABDOMEN": 1,
+      "ARM": 2,
+      "BACK": 3,
+      "CHEST": 4,
+      "EAR": 5,
+      "FACE": 6,
+      "FOOT": 7,
+      "FOREARM": 8,
+      "HAND": 9,
+      "LIP": 10,
+      "NECK": 11,
+      "NOSE": 12,
+      "SCALP": 13,
+      "THIGH": 14
+    },
+    "smoke": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "drink": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "pesticide": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "skin_cancer_history": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "cancer_history": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "has_piped_water": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "has_sewage_system": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "itch": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "grew": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "hurt": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "changed": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "bleed": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "elevation": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    },
+    "biopsed": {
+      "<UNK>": 0,
+      "False": 1,
+      "True": 2
+    }
+  },
+  "cat_cardinalities": [
+    3,
+    8,
+    9,
+    7,
+    15,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "num_medians": {
+    "age": 62.0,
+    "diameter_1": 10.0,
+    "diameter_2": 8.0
+  },
+  "scaler_mean": {
+    "age": 60.25870646766169,
+    "diameter_1": 11.15497512437811,
+    "diameter_2": 8.471517412935324
+  },
+  "scaler_std": {
+    "age": 15.795182725494163,
+    "diameter_1": 6.467216416934012,
+    "diameter_2": 4.4782320034319865
+  }
+}

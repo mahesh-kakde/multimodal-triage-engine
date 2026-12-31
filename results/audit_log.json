@@ -1,0 +1,197 @@
+{
+  "split_file": "data/splits/pad_split_seed42.json",
+  "seed": 42,
+  "thresholds": [
+    0,
+    2,
+    4
+  ],
+  "disjointness_checks": {
+    "patient_id": {
+      "train_val_overlap": 0,
+      "train_test_overlap": 0,
+      "val_test_overlap": 0
+    },
+    "composite_lesion_id": {
+      "train_val_overlap": 0,
+      "train_test_overlap": 0,
+      "val_test_overlap": 0
+    },
+    "lesion_id": {
+      "train_val_overlap": 57,
+      "train_test_overlap": 50,
+      "val_test_overlap": 10
+    }
+  },
+  "cross_split_duplicates": {
+    "train_val": {
+      "sha256_exact": {
+        "n_pairs": 0,
+        "same_class_pairs": 0,
+        "cross_class_pairs": 0,
+        "unique_train_images": 0,
+        "unique_val_images": 0,
+        "sample_pairs": []
+      },
+      "phash_64bit": {
+        "d_le_0": {
+          "n_pairs": 0,
+          "same_class_pairs": 0,
+          "cross_class_pairs": 0,
+          "unique_train_images": 0,
+          "unique_val_images": 0,
+          "sample_pairs": []
+        },
+        "d_le_2": {
+          "n_pairs": 0,
+          "same_class_pairs": 0,
+          "cross_class_pairs": 0,
+          "unique_train_images": 0,
+          "unique_val_images": 0,
+          "sample_pairs": []
+        },
+        "d_le_4": {
+          "n_pairs": 1,
+          "same_class_pairs": 1,
+          "cross_class_pairs": 0,
+          "unique_train_images": 1,
+          "unique_val_images": 1,
+          "sample_pairs": [
+            {
+              "train_img": "PAT_1694_3110_213.png",
+              "val_img": "PAT_1733_3239_934.png",
+              "train_patient": "PAT_1694",
+              "val_patient": "PAT_1733",
+              "train_class": "NEV",
+              "val_class": "NEV",
+              "same_class": true,
+              "hamming_distance": 4
+            }
+          ]
+        }
+      }
+    },
+    "train_test": {
+      "sha256_exact": {
+        "n_pairs": 0,
+        "same_class_pairs": 0,
+        "cross_class_pairs": 0,
+        "unique_train_images": 0,
+        "unique_test_images": 0,
+        "sample_pairs": []
+      },
+      "phash_64bit": {
+        "d_le_0": {
+          "n_pairs": 0,
+          "same_class_pairs": 0,
+          "cross_class_pairs": 0,
+          "unique_train_images": 0,
+          "unique_test_images": 0,
+          "sample_pairs": []
+        },
+        "d_le_2": {
+          "n_pairs": 0,
+          "same_class_pairs": 0,
+          "cross_class_pairs": 0,
+          "unique_train_images": 0,
+          "unique_test_images": 0,
+          "sample_pairs": []
+        },
+        "d_le_4": {
+          "n_pairs": 1,
+          "same_class_pairs": 1,
+          "cross_class_pairs": 0,
+          "unique_train_images": 1,
+          "unique_test_images": 1,
+          "sample_pairs": [
+            {
+              "train_img": "PAT_1694_3110_213.png",
+              "test_img": "PAT_2161_4819_719.png",
+              "train_patient": "PAT_1694",
+              "test_patient": "PAT_2161",
+              "train_class": "NEV",
+              "test_class": "NEV",
+              "same_class": true,
+              "hamming_distance": 4
+            }
+          ]
+        }
+      }
+    },
+    "val_test": {
+      "sha256_exact": {
+        "n_pairs": 0,
+        "same_class_pairs": 0,
+        "cross_class_pairs": 0,
+        "unique_val_images": 0,
+        "unique_test_images": 0,
+        "sample_pairs": []
+      },
+      "phash_64bit": {
+        "d_le_0": {
+          "n_pairs": 0,
+          "same_class_pairs": 0,
+          "cross_class_pairs": 0,
+          "unique_val_images": 0,
+          "unique_test_images": 0,
+          "sample_pairs": []
+        },
+        "d_le_2": {
+          "n_pairs": 0,
+          "same_class_pairs": 0,
+          "cross_class_pairs": 0,
+          "unique_val_images": 0,
+          "unique_test_images": 0,
+          "sample_pairs": []
+        },
+        "d_le_4": {
+          "n_pairs": 1,
+          "same_class_pairs": 1,
+          "cross_class_pairs": 0,
+          "unique_val_images": 1,
+          "unique_test_images": 1,
+          "sample_pairs": [
+            {
+              "val_img": "PAT_1733_3239_934.png",
+              "test_img": "PAT_2161_4819_719.png",
+              "val_patient": "PAT_1733",
+              "test_patient": "PAT_2161",
+              "val_class": "NEV",
+              "test_class": "NEV",
+              "same_class": true,
+              "hamming_distance": 4
+            }
+          ]
+        }
+      }
+    }
+  },
+  "provenance": {
+    "timestamp_utc": "2026-12-31T05:36:12.846640+00:00",
+    "git_sha": "66000fe",
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.14.6",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count_logical": 16,
+    "device": "cpu",
+    "execution_provider": null,
+    "cuda_available": false,
+    "cuda_device_name": null,
+    "versions": {
+      "torch": "2.14.0+cpu",
+      "torchvision": "0.29.0",
+      "numpy": "2.5.3",
+      "pandas": "3.0.6",
+      "scikit_learn": "1.9.0",
+      "scipy": "1.18.1",
+      "pillow": "12.3.0",
+      "onnx": "1.24.0",
+      "onnxruntime": "1.32.0",
+      "onnxconverter_common": "1.16.0",
+      "onnxscript": "0.7.2",
+      "wandb": null
+    },
+    "cpu_count_physical": 12,
+    "ram_total_gb": 15.63
+  }
+}
