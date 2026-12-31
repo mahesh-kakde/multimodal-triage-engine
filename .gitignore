@@ -1,2 +1,10 @@
 # local agent working memory
 resources/
+
+# raw dataset files
+data/pad_ufes_20/
+
+# python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
